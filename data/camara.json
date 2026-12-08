@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T00:54:46.753742+00:00",
+  "atualizado_em": "2026-12-08T22:42:57.183579+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 16,
@@ -4378,47 +4378,6 @@
         }
       ]
     },
-    "receitas": {
-      "total": 2,
-      "registros": [
-        {
-          "chave": {
-            "codigoDaReceita": 34,
-            "ano": 2026,
-            "mes": "12",
-            "codigoDoOrgao": 11
-          },
-          "orgaoUnidadeGestora": "CAMARA MUNICIPAL DE GAMELEIRA DE GOIAS",
-          "fonteDaReceita": "1.00.000 - Recursos Não vinculados de Impostos",
-          "receita": "Remuneração de Depósitos Bancários - Geral - Principal",
-          "naturezaDaReceita": "1321.01.1.1 - Remuneração de Depósitos Bancários - Geral - Principal",
-          "origemDoRecurso": "Outras Fontes de Recursos",
-          "valorOrcado": 0,
-          "arrecadacao": 0,
-          "valorAcumulado": 20530.74,
-          "ano": 2026
-        },
-        {
-          "chave": {
-            "codigoDaReceita": -1,
-            "ano": 2026,
-            "mes": "12",
-            "codigoDoOrgao": 11
-          },
-          "orgaoUnidadeGestora": "CAMARA MUNICIPAL DE GAMELEIRA DE GOIAS",
-          "fonteDaReceita": "1.00.000 - Recursos Não vinculados de Impostos",
-          "receita": "TRANSFERÊNCIAS RECEBIDAS",
-          "naturezaDaReceita": "9999.99.99.99 - TRANSFERÊNCIAS RECEBIDAS",
-          "origemDoRecurso": "Outras Fontes de Recursos",
-          "valorOrcado": 2284614.72,
-          "arrecadacao": 0,
-          "valorAcumulado": 2094230.16,
-          "ano": 2026
-        }
-      ],
-      "paginaAtual": 1,
-      "ano": "2026",
-      "mes": "12"
-    }
+    "receitas": 0
   }
 }

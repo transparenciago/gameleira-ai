@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T00:54:51.463280+00:00",
+  "atualizado_em": "2026-12-08T22:43:04.482114+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -119,6 +119,7 @@
           "nome": "ADRIELE BEATRIZ SOUSA SANTOS",
           "cargo": "TÉCNICO DE ENFERMAGEM",
           "dataAdmissao": "01/08/2025",
+          "dataExoneracao": "30/12/2026",
           "proventos": 3627.26,
           "descontos": 323.86,
           "totalLiquido": 3303.4,
@@ -362,6 +363,7 @@
           "nome": "AMANDA RODRIGUES DOS SANTOS",
           "cargo": "TÉCNICO DE ENFERMAGEM",
           "dataAdmissao": "01/08/2025",
+          "dataExoneracao": "30/12/2026",
           "proventos": 3627.26,
           "descontos": 323.86,
           "totalLiquido": 3303.4,
@@ -1145,6 +1147,7 @@
           "nome": "CARLOS DANIEL BARBOSA ARAUJO",
           "cargo": "TÉCNICO DE ENFERMAGEM",
           "dataAdmissao": "01/08/2025",
+          "dataExoneracao": "30/12/2026",
           "proventos": 3627.26,
           "descontos": 323.86,
           "totalLiquido": 3303.4,
