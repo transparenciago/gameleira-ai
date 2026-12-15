@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T02:48:23.666198+00:00",
+  "atualizado_em": "2026-12-15T09:01:47.824612+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -1621,8 +1621,8 @@
           "objeto": "CONTRATO DE PRESTAÇÃO DE SERVIÇO Nº044/2026.",
           "fiscal_contrato": "KARYNE FLEURI",
           "periodo": "2 meses e 5 dias",
-          "valor_executado": null,
-          "saldo": "48.500,00",
+          "valor_executado": "48.500,00",
+          "saldo": null,
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
