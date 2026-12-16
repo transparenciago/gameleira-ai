@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T09:01:42.458753+00:00",
+  "atualizado_em": "2026-12-16T05:20:01.686218+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 16,
@@ -120,6 +120,7 @@
           "nome": "JESSIKA KENIELLE MORAIS DA SILVA",
           "cargo": "Auxiliar parlamentar",
           "dataAdmissao": "01/01/2026",
+          "dataExoneracao": "31/12/2026",
           "proventos": 3219.84,
           "descontos": 274.97,
           "totalLiquido": 2944.87,
@@ -147,6 +148,7 @@
           "nome": "LARISSA RODRIGUES DA SILVA",
           "cargo": "Secretário administrativo",
           "dataAdmissao": "01/01/2026",
+          "dataExoneracao": "31/12/2026",
           "proventos": 3369.6,
           "descontos": 292.94,
           "totalLiquido": 3076.66,
@@ -201,6 +203,7 @@
           "nome": "MARCILENE RODRIGUES DE MORAIS",
           "cargo": "Auxiliar de serviços gerais",
           "dataAdmissao": "03/08/2026",
+          "dataExoneracao": "31/12/2026",
           "proventos": 2745.6,
           "descontos": 222.78,
           "totalLiquido": 2522.82,

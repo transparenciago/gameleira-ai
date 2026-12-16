@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T09:01:47.824612+00:00",
+  "atualizado_em": "2026-12-16T05:20:06.748584+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -2781,8 +2781,8 @@
           "objeto": "CONTRATO DE AQUISIÇÃO DA AGRICULTURA FAMILIAR N°018/2026.",
           "fiscal_contrato": "ADRIENE CRISTINA ...OLIVEIRA E OUTROS",
           "periodo": "9 meses e 6 dias",
-          "valor_executado": "2.876,80",
-          "saldo": "24.093,20",
+          "valor_executado": "4.809,65",
+          "saldo": "22.160,35",
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
@@ -5179,12 +5179,12 @@
         "data_assinatura": "2025-06-19 09:08:14",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 12:56:41",
+        "atualizado_em": "2026-12-08 14:25:45",
         "data_inicio": "2026-09-01",
         "data_final": null,
         "total": "6",
-        "descricao": "<strong>Não realização de ADESÃO À ATA DE REGISTRO DE PREÇOS, no período de 01 de Setembro de 2026 até 24 de Novembro de 2026. <u>Conferir Declaração.</u></strong>",
-        "descricao_mobile": "<strong>Não realização de ADESÃO À ATA DE REGISTRO DE PREÇOS, no período de 01 de Setembro de 2026 até 24 de Novembro de 2026. <u>Conferir Declaração.</u></strong>"
+        "descricao": "<strong>Não realização de ADESÃO À ATA DE REGISTRO DE PREÇOS, no período de 01 de Setembro de 2026 até 08 de Dezembro de 2026. <u>Conferir Declaração.</u></strong>",
+        "descricao_mobile": "<strong>Não realização de ADESÃO À ATA DE REGISTRO DE PREÇOS, no período de 01 de Setembro de 2026 até 08 de Dezembro de 2026. <u>Conferir Declaração.</u></strong>"
       },
       {
         "id": "29",
@@ -5198,12 +5198,12 @@
         "data_assinatura": "2026-04-08 13:12:40",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 13:45:43",
+        "atualizado_em": "2026-12-08 13:36:31",
         "data_inicio": "2026-02-21",
         "data_final": null,
         "total": "6",
-        "descricao": "<strong>Não realização de INEXIGIBILIDADE DE LICITAÇÃO, no período de 21 de Fevereiro de 2026 até 24 de Novembro de 2026. <u>Conferir Declaração.</u></strong>",
-        "descricao_mobile": "<strong>Não realização de INEXIGIBILIDADE DE LICITAÇÃO, no período de 21 de Fevereiro de 2026 até 24 de Novembro de 2026. <u>Conferir Declaração.</u></strong>"
+        "descricao": "<strong>Não realização de INEXIGIBILIDADE DE LICITAÇÃO, no período de 21 de Fevereiro de 2026 até 08 de Dezembro de 2026. <u>Conferir Declaração.</u></strong>",
+        "descricao_mobile": "<strong>Não realização de INEXIGIBILIDADE DE LICITAÇÃO, no período de 21 de Fevereiro de 2026 até 08 de Dezembro de 2026. <u>Conferir Declaração.</u></strong>"
       },
       {
         "id": "25",
@@ -5217,7 +5217,7 @@
         "data_assinatura": "2025-06-19 09:08:14",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 12:56:41",
+        "atualizado_em": "2026-12-08 14:25:45",
         "data_inicio": "2025-06-01",
         "data_final": "2026-06-30",
         "total": "6",
@@ -5236,7 +5236,7 @@
         "data_assinatura": "2025-06-19 09:08:14",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 12:56:41",
+        "atualizado_em": "2026-12-08 14:25:45",
         "data_inicio": "2025-01-01",
         "data_final": "2025-04-30",
         "total": "6",
@@ -5255,7 +5255,7 @@
         "data_assinatura": "2025-06-19 09:08:14",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 12:56:41",
+        "atualizado_em": "2026-12-08 14:25:45",
         "data_inicio": "2024-01-01",
         "data_final": "2024-12-31",
         "total": "6",
@@ -5274,7 +5274,7 @@
         "data_assinatura": "2025-06-19 09:08:14",
         "lembretes": "0",
         "ocultar_modalidades": "0",
-        "atualizado_em": "2026-11-24 12:56:41",
+        "atualizado_em": "2026-12-08 14:25:45",
         "data_inicio": "2022-01-01",
         "data_final": "2022-12-31",
         "total": "6",
