@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T17:24:06.995969+00:00",
+  "atualizado_em": "2026-12-18T17:00:26.798875+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -1528,7 +1528,7 @@
           "data_firmatura": "03/11/2026",
           "inicio_vigencia": "03/11/2026",
           "fim_vigencia": "31/12/2026",
-          "fornecedor_nome": "BRIZZA PRODUÇÕES CULTURAS LTDA",
+          "fornecedor_nome": "BRIZZA PRODUCOES CULTURAIS LTDA",
           "fornecedor_cpfcnpj": "11.742.042/0001-14",
           "coronavirus": null,
           "objeto": "CONTRATO Nº047/2026.",
@@ -1679,8 +1679,8 @@
           "objeto": "CONTRATO DE PRSTAÇÃO DE SERVIÇO TÉCNICOS ESPECIALIZADOS DE ENGENHARIA Nº042/2026.",
           "fiscal_contrato": "KARYNE FLEURI",
           "periodo": "2 meses e 29 dias",
-          "valor_executado": "6.000,00",
-          "saldo": "3.000,00",
+          "valor_executado": "9.000,00",
+          "saldo": null,
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
