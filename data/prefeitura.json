@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T16:27:17.021022+00:00",
+  "atualizado_em": "2026-12-21T20:31:01.121171+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -228,6 +228,7 @@
           "nome": "ALEX WILLIAN GANDINE RODRIGUES",
           "cargo": "GESTOR DE PROGRAMAS",
           "dataAdmissao": "29/07/2026",
+          "dataExoneracao": "21/12/2026",
           "proventos": 2509.06,
           "descontos": 532.47,
           "totalLiquido": 1976.59,
@@ -2288,8 +2289,8 @@
           "objeto": "CONTRATO DE PRESTAÇÃO DE SERVIÇO Nº025/2026.",
           "fiscal_contrato": "ADRIENNE STEPHANE DOS SANTOS DUARTE",
           "periodo": "5 meses e 21 dias",
-          "valor_executado": "20.000,00",
-          "saldo": "4.000,00",
+          "valor_executado": "24.000,00",
+          "saldo": null,
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
