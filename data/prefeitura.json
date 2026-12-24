@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T20:31:01.121171+00:00",
+  "atualizado_em": "2026-12-24T18:00:08.031824+00:00",
   "dados": {
     "folha_pagamento": {
       "total": 349,
@@ -1477,8 +1477,8 @@
           "objeto": "CONTRATO DE PRESTAÇÃO DE SERVIÇOS Nº049/2026.",
           "fiscal_contrato": "KARYNE FLEURI",
           "periodo": "1 mês",
-          "valor_executado": "36.889,58",
-          "saldo": "36.889,58",
+          "valor_executado": "73.779,16",
+          "saldo": null,
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
@@ -2376,8 +2376,8 @@
           "objeto": "CONTRATO Nº024.",
           "fiscal_contrato": "WELISVANIA DIVINA...A DA SILVA SANTOS",
           "periodo": "1 mês",
-          "valor_executado": null,
-          "saldo": "21.615,00",
+          "valor_executado": "21.615,00",
+          "saldo": null,
           "local_da_execucao": null,
           "numero_colare": null,
           "data_colare": null,
